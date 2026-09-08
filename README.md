@@ -18,8 +18,10 @@ Interactive archival game prototype developed for the MA Computational Arts summ
 - Audio Feedback: General UI click sound and room object pickup sound.
 - Visual Assets: AI generated archival scenes, evidence objects, character cards, and interface backgrounds.
 
-## Author and Acknowledgements
+## References
 
-Author: Zhang Yijianbing, MA Computational Arts, Goldsmiths, University of London.
-
-Project support: Goldsmiths MA Computational Arts teaching team.
+- Jacques Derrida, `Archive Fever`
+- Ian Bogost, `Persuasive Games`
+- Tracy Fullerton, `Game Design Workshop`
+- MDN Web Docs: https://developer.mozilla.org/
+- HTML Living Standard: https://html.spec.whatwg.org/
