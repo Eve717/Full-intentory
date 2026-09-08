@@ -2,13 +2,9 @@
 
 Interactive archival game prototype developed for the MA Computational Arts summer project at Goldsmiths, University of London.
 
-## Concept
+## Concept and Background
 
-Full Inventory imagines a posthumous archive where a person is processed through organic, digital, and relational assets. The work asks what happens when an institution tries to make a life fully searchable, transferable, and complete.
-
-## Background
-
-The project draws on death administration, digital inheritance, medical records, and evidence board aesthetics. It uses the language of bureaucracy and investigation to question what can be recorded after death, and what remains unresolved.
+Full Inventory imagines a posthumous archive where a person is processed through organic, digital, and relational assets. Drawing on death administration, digital inheritance, medical records, and evidence board aesthetics, the work uses the language of bureaucracy and investigation to ask what can be recorded after death, and what remains unresolved.
 
 ## Repository Contents
 
