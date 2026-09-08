@@ -18,14 +18,6 @@ Interactive archival game prototype developed for the MA Computational Arts summ
 - Audio Feedback: General UI click sound and room object pickup sound.
 - Visual Assets: AI generated archival scenes, evidence objects, character cards, and interface backgrounds.
 
-## References
-
-- Jacques Derrida, `Archive Fever`
-- Ian Bogost, `Persuasive Games`
-- Tracy Fullerton, `Game Design Workshop`
-- MDN Web Docs: https://developer.mozilla.org/
-- HTML Living Standard: https://html.spec.whatwg.org/
-
 ## Acknowledgements
 
 I would like to thank my supervisor, Rachel Falconer, for her guidance and support throughout this project.
