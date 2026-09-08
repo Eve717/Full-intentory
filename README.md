@@ -28,6 +28,6 @@ Interactive archival game prototype developed for the MA Computational Arts summ
 
 ## Acknowledgements
 
-With thanks to Rachel Falconer for supervision and guidance throughout the project.
+I would like to thank my supervisor, Rachel Falconer, for her guidance and support throughout this project.
 
-Thanks also to the Goldsmiths MA Computational Arts technical team and teaching team for their support during development and installation planning.
+I would also like to thank the Goldsmiths MA Computational Arts technical team and teaching team for their support during development and installation planning.
