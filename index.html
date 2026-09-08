@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Full Inventory</title>
+  <link rel="stylesheet" href="./styles.css?v=game-78" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="top-hud">
+        <div>
+          <span class="hud-code">BPAS-2026-04417</span>
+          <span class="hud-sub">Full Inventory</span>
+        </div>
+        <div class="hud-actions">
+          <button id="demoBtn" type="button" title="Play automatic demo sequence">AUTO DEMO</button>
+          <button id="tuneBtn" type="button" title="Open visual adjustment panel">ADJUST</button>
+          <button id="resetBtn" type="button" title="Restart case">RESET</button>
+        </div>
+      </section>
+
+      <section class="playfield" aria-live="polite">
+        <div class="scene" id="scene">
+          <div class="room-depth" aria-hidden="true"></div>
+          <div class="scene-scan" aria-hidden="true"></div>
+          <div class="protocol-title" aria-hidden="true">FULL INVENTORY</div>
+          <div class="scene-menu" aria-label="Protocol menu">
+            <button data-action="new-recording" type="button">NEW RECORDING</button>
+            <button data-action="case-folder" type="button">CASE FOLDER</button>
+            <button data-action="load-anomaly" type="button">LOAD ANOMALY</button>
+          </div>
+          <div class="paper-cluster" aria-hidden="true">
+            <span class="paper-slip paper-slip-a">BPAS FORM 17-B<br />ORGAN TRANSFER</span>
+            <span class="paper-slip paper-slip-b">MOSS<br />CASE 04417<br />UNRESOLVED</span>
+            <span class="paper-slip paper-slip-c">asset relation<br />cannot be inherited</span>
+          </div>
+          <div class="recording-overlay" aria-hidden="true">
+            <span class="rec-mark">REC 04417</span>
+            <span>FIELD INSPECTION / FLAME REGISTERED</span>
+          </div>
+          <section class="clue-board" aria-label="Case evidence map">
+            <div class="board-heading">
+              <p>CASE 04417</p>
+              <h2>Inventory Map</h2>
+            </div>
+            <div class="board-grid">
+              <button class="board-card board-card-material has-photo" data-action="materialRoom" type="button">
+                <span class="photo-slot photo-material">PHOTO 01</span>
+                <strong>ORGANIC ASSETS</strong>
+              </button>
+              <button class="board-card board-card-digital has-photo" data-action="digitalRoom" type="button">
+                <span class="photo-slot photo-digital">PHOTO 02</span>
+                <strong>DIGITAL ESTATE</strong>
+              </button>
+              <button class="board-card board-card-relational has-photo" data-action="relationalRoom" type="button">
+                <span class="photo-slot photo-relational">PHOTO 03</span>
+                <strong>RELATIONAL ESTATE</strong>
+              </button>
+            </div>
+          </section>
+          <button class="back-button" data-action="back" type="button">BACK</button>
+          <div class="wooden-box">
+            <div class="box-back"></div>
+            <div class="mirror-grid" id="mirrorGrid" aria-hidden="true">
+              <span></span><span></span><span></span>
+              <span></span><span></span><span></span>
+              <span></span><span></span><span></span>
+            </div>
+            <div class="candelabra" id="candelabra" aria-hidden="true">
+              <span class="cup cup-left"></span>
+              <span class="cup cup-mid"></span>
+              <span class="cup cup-right"></span>
+              <span class="arm arm-left"></span>
+              <span class="arm arm-right"></span>
+              <span class="curl curl-left"></span>
+              <span class="curl curl-right"></span>
+              <span class="stem"></span>
+              <span class="base"></span>
+              <span class="chain chain-left"></span>
+              <span class="chain chain-right"></span>
+              <span class="organ organ-left">001</span>
+              <span class="organ organ-right flagged">023</span>
+            </div>
+            <button class="hotspot hotspot-cloth" data-action="reveal" type="button">START</button>
+            <button class="hotspot hotspot-object" data-action="inspect" type="button">Inspect Flame</button>
+            <button class="hotspot hotspot-tags" data-action="assets" type="button">Desk Evidence</button>
+            <button class="hotspot hotspot-file" data-action="files" type="button">Case File</button>
+          </div>
+          <div class="black-cloth" id="cloth" aria-hidden="true"></div>
+        </div>
+
+        <aside class="interface-panel">
+          <div class="panel-header">
+            <span id="panelMode">COVERED OBJECT</span>
+            <span class="signal">LIVE</span>
+          </div>
+          <div class="panel-wipe" aria-hidden="true"></div>
+          <div id="panelContent" class="panel-content"></div>
+          <div class="inventory-strip">
+            <button data-action="material" type="button">ORGANIC</button>
+            <button data-action="digital" type="button">DIGITAL</button>
+            <button data-action="relational" type="button">RELATIONAL</button>
+          </div>
+          <section class="bottom-log" id="log"></section>
+        </aside>
+
+        <section class="evidence-overlay" id="evidenceOverlay" aria-live="polite">
+          <div class="evidence-frame">
+            <p class="evidence-kicker" id="evidenceKicker">EVIDENCE FOOTAGE</p>
+            <h2 id="evidenceTitle">Loading</h2>
+            <p id="evidenceStatus">LOADING EVIDENCE FOOTAGE...</p>
+            <div class="evidence-testimony-card" id="evidenceTestimony" aria-hidden="true">
+              <img id="evidenceWitnessImage" alt="" />
+              <div>
+                <span id="evidenceWitnessCode"></span>
+                <strong id="evidenceWitnessRole"></strong>
+                <p id="evidenceWitnessLine"></p>
+                <form class="testimony-question" id="testimonyQuestionForm">
+                  <label for="testimonyQuestion">ASK ABOUT THE RECORD</label>
+                  <div>
+                    <input id="testimonyQuestion" autocomplete="off" placeholder="type a question..." />
+                    <button type="submit">ASK</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+            <button class="evidence-start-button" id="evidenceStart" type="button">CONTINUE TESTIMONY</button>
+            <button class="evidence-close-button" id="evidenceClose" type="button">RETURN TO FILE</button>
+          </div>
+        </section>
+      </section>
+
+      <aside class="tune-panel" id="tunePanel" aria-label="Visual adjustment panel">
+        <div class="tune-header">
+          <strong>Visual Adjust</strong>
+          <button id="closeTuneBtn" type="button">Close</button>
+        </div>
+        <label>Red darkness <input data-var="--red-darkness" type="range" min="0" max="1" step="0.01" value="0.38" /></label>
+        <label>Red UI <input data-var="--red-strength" type="range" min="0" max="1" step="0.01" value="0.78" /></label>
+        <label>Frame radius <input data-var="--frame-radius" type="range" min="0" max="28" step="1" value="12" data-unit="px" /></label>
+        <label>Scene scale <input data-var="--scene-scale" type="range" min="0.86" max="1.12" step="0.01" value="1" /></label>
+        <label>Overlay opacity <input data-var="--paper-layer-opacity" type="range" min="0" max="1" step="0.01" value="0.34" /></label>
+        <label>
+          Typeface
+          <select id="fontSelect">
+            <option value="serif">Case Serif</option>
+            <option value="typewriter">Archive Typewriter</option>
+            <option value="bureau">Bureau Sans</option>
+            <option value="newspaper">Newspaper Serif</option>
+            <option value="system">Clean System</option>
+          </select>
+        </label>
+      </aside>
+    </main>
+
+    <script src="./app.js?v=game-78"></script>
+  </body>
+</html>
