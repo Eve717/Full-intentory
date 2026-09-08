@@ -1,2 +1,5 @@
 .DS_Store
 assets/video/
+
+.ssh-push-key
+.ssh-push-key.pub
