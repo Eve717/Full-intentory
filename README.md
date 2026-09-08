@@ -25,3 +25,7 @@ Interactive archival game prototype developed for the MA Computational Arts summ
 - Tracy Fullerton, `Game Design Workshop`
 - MDN Web Docs: https://developer.mozilla.org/
 - HTML Living Standard: https://html.spec.whatwg.org/
+
+## Acknowledgements
+
+Supervisor: Rachel Falconer
