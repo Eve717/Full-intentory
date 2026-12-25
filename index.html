@@ -3,11 +3,32 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Full Inventory — an interactive archival game about posthumous assets, digital inheritance, and what remains unresolved. By Yijianbing Zhang, Goldsmiths MA Computational Arts." />
+    <meta property="og:title" content="Full Inventory" />
+    <meta property="og:description" content="An interactive archival game: process a life through organic, digital, and relational assets." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./assets/evidence-board-composited.webp" />
     <title>Full Inventory</title>
-  <link rel="stylesheet" href="./styles.css?v=game-78" />
+  <link rel="stylesheet" href="./styles.css?v=launch-1" />
   </head>
   <body>
     <main class="game-shell">
+      <section class="onboarding" id="onboarding" aria-label="Case briefing">
+        <div class="onboarding-card">
+          <p class="onboarding-kicker">BPAS · CASE 04417 · INVESTIGATOR BRIEFING</p>
+          <h1>Full Inventory</h1>
+          <p class="onboarding-lede">A life has been processed into assets. You are the investigator assigned to close the file.</p>
+          <ol class="onboarding-steps">
+            <li><strong>Enter the three rooms</strong> — Organic Assets, Digital Estate, Relational Estate.</li>
+            <li><strong>Record at least 3 clues in each room</strong> to unlock its witness testimony. Turn each room to inspect every side.</li>
+            <li><strong>Question each witness</strong>, then file the evidence. Complete all three testimonies to close the case.</li>
+          </ol>
+          <p class="onboarding-note">About 10 minutes · Best on desktop · One asset will not resolve.</p>
+          <button class="onboarding-begin" id="onboardingBegin" type="button">BEGIN INVESTIGATION</button>
+          <p class="onboarding-credit">By Yijianbing Zhang · Goldsmiths MA Computational Arts</p>
+        </div>
+      </section>
+
       <section class="top-hud">
         <div>
           <span class="hud-code">BPAS-2026-04417</span>
@@ -154,6 +175,6 @@
       </aside>
     </main>
 
-    <script src="./app.js?v=game-78"></script>
+    <script src="./app.js?v=launch-1"></script>
   </body>
 </html>
