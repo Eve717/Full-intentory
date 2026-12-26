@@ -382,7 +382,7 @@ button {
     radial-gradient(circle at 49% 45%, rgba(255, 196, 91, 0.16), transparent 18%),
     linear-gradient(180deg, transparent 0 63%, rgba(0, 0, 0, 0.28) 100%),
     linear-gradient(90deg, rgba(0, 0, 0, 0.58), transparent 24% 74%, rgba(0, 0, 0, 0.26)),
-    url("./assets/office-candelabra-bg.webp") center / cover no-repeat,
+    url("./assets/office-candelabra-bg.png") center / cover no-repeat,
     #080606;
   filter: saturate(0.9) contrast(1.04);
   transform: scale(var(--scene-scale));
@@ -394,7 +394,7 @@ button {
     linear-gradient(rgba(92, 10, 10, calc(var(--red-darkness) * 0.12)), rgba(92, 10, 10, calc(var(--red-darkness) * 0.12))),
     linear-gradient(180deg, rgba(0, 0, 0, 0.04) 0 68%, rgba(0, 0, 0, 0.34) 100%),
     linear-gradient(90deg, rgba(0, 0, 0, 0.36), transparent 28% 72%, rgba(0, 0, 0, 0.34)),
-    url("./assets/evidence-board-composited.webp") center / cover no-repeat,
+    url("./assets/evidence-board-composited.png") center / cover no-repeat,
     #080606;
 }
 
@@ -1322,15 +1322,15 @@ body:has(.room-scene.clue-book-open) .back-button {
 }
 
 .file-card-organic {
-  background-image: url("./assets/card-organic.webp");
+  background-image: url("./assets/card-organic.png");
 }
 
 .file-card-digital {
-  background-image: url("./assets/card-digital.webp");
+  background-image: url("./assets/card-digital.png");
 }
 
 .file-card-relational {
-  background-image: url("./assets/card-relational.webp");
+  background-image: url("./assets/card-relational.png");
 }
 
 .file-card::before {
@@ -1504,22 +1504,22 @@ body:has(.room-scene.clue-book-open) .back-button {
   background:
     linear-gradient(180deg, rgba(0, 0, 0, 0.68), rgba(0, 0, 0, 0.82)),
     radial-gradient(circle at 50% 48%, rgba(0, 0, 0, 0.08), rgba(0, 0, 0, 0.58) 68%),
-    url("./assets/evidence-testimony-digital-bg.webp") center / cover no-repeat,
+    url("./assets/evidence-testimony-digital-bg.png") center / cover no-repeat,
     #030302;
   transition: opacity 240ms ease;
 }
 
 .countdown-3 .evidence-overlay {
-  background: #030302 url("./assets/countdown-3.webp") center / contain no-repeat;
+  background: #030302 url("./assets/countdown-3.png") center / contain no-repeat;
 }
 
 .countdown-2 .evidence-overlay {
-  background: #030302 url("./assets/countdown-2.webp") center / contain no-repeat;
+  background: #030302 url("./assets/countdown-2.png") center / contain no-repeat;
   filter: sepia(0.22) saturate(0.78) brightness(0.88) contrast(1.13);
 }
 
 .countdown-1 .evidence-overlay {
-  background: #030302 url("./assets/countdown-1.webp") center / contain no-repeat;
+  background: #030302 url("./assets/countdown-1.png") center / contain no-repeat;
 }
 
 .evidence-open .evidence-overlay {
@@ -1797,7 +1797,7 @@ body:has(.room-scene.clue-book-open) .back-button {
 }
 
 .file-card-organic .video-placeholder::before {
-  background-image: url("./assets/material-assets-photo.webp");
+  background-image: url("./assets/material-assets-photo.png");
 }
 
 .file-card-digital .video-placeholder {
@@ -1808,7 +1808,7 @@ body:has(.room-scene.clue-book-open) .back-button {
 }
 
 .file-card-digital .video-placeholder::before {
-  background-image: url("./assets/digital-assets-photo.webp");
+  background-image: url("./assets/digital-assets-photo.png");
 }
 
 .file-card-relational .video-placeholder {
@@ -1819,7 +1819,7 @@ body:has(.room-scene.clue-book-open) .back-button {
 }
 
 .file-card-relational .video-placeholder::before {
-  background-image: url("./assets/relational-assets-photo.webp");
+  background-image: url("./assets/relational-assets-photo.png");
 }
 
 .room-scene {
@@ -2049,7 +2049,7 @@ body:has(.room-scene.clue-book-open) .back-button {
 .room-scene-organic {
   background-image:
     linear-gradient(90deg, rgba(6, 2, 1, 0.46), rgba(36, 12, 7, 0.06), rgba(6, 2, 1, 0.55)),
-    url("./assets/organic-room-front.webp"),
+    url("./assets/organic-room-front.png"),
     radial-gradient(circle at 44% 42%, rgba(156, 42, 35, 0.28), transparent 22%),
     linear-gradient(90deg, rgba(8, 3, 2, 0.96), rgba(52, 24, 15, 0.48), rgba(8, 3, 2, 0.96));
   background-position: center, center, center, center;
@@ -2059,7 +2059,7 @@ body:has(.room-scene.clue-book-open) .back-button {
 .room-scene-organic[data-room-view="left"] {
   background-image:
     linear-gradient(90deg, rgba(6, 2, 1, 0.5), rgba(36, 12, 7, 0.04), rgba(6, 2, 1, 0.6)),
-    url("./assets/organic-room-left.webp"),
+    url("./assets/organic-room-left.png"),
     radial-gradient(circle at 25% 54%, rgba(156, 42, 35, 0.22), transparent 22%),
     linear-gradient(90deg, rgba(8, 3, 2, 0.96), rgba(52, 24, 15, 0.48), rgba(8, 3, 2, 0.96));
   background-position: center, center, center, center;
@@ -2069,7 +2069,7 @@ body:has(.room-scene.clue-book-open) .back-button {
 .room-scene-organic[data-room-view="right"] {
   background-image:
     linear-gradient(90deg, rgba(6, 2, 1, 0.52), rgba(36, 12, 7, 0.04), rgba(6, 2, 1, 0.56)),
-    url("./assets/organic-room-right.webp"),
+    url("./assets/organic-room-right.png"),
     radial-gradient(circle at 66% 42%, rgba(156, 42, 35, 0.24), transparent 24%),
     linear-gradient(90deg, rgba(8, 3, 2, 0.96), rgba(52, 24, 15, 0.48), rgba(8, 3, 2, 0.96));
   background-position: center, center, center, center;
@@ -2079,7 +2079,7 @@ body:has(.room-scene.clue-book-open) .back-button {
 .room-scene-digital {
   background-image:
     linear-gradient(90deg, rgba(6, 2, 1, 0.54), rgba(36, 12, 7, 0.05), rgba(6, 2, 1, 0.6)),
-    url("./assets/digital-room-front.webp"),
+    url("./assets/digital-room-front.png"),
     radial-gradient(circle at 52% 42%, rgba(90, 111, 91, 0.2), transparent 23%),
     linear-gradient(90deg, rgba(5, 7, 5, 0.96), rgba(28, 39, 29, 0.5), rgba(8, 3, 2, 0.96));
   background-position: center, center, center, center;
@@ -2089,7 +2089,7 @@ body:has(.room-scene.clue-book-open) .back-button {
 .room-scene-digital[data-room-view="left"] {
   background-image:
     linear-gradient(90deg, rgba(6, 2, 1, 0.56), rgba(36, 12, 7, 0.04), rgba(6, 2, 1, 0.58)),
-    url("./assets/digital-room-left.webp"),
+    url("./assets/digital-room-left.png"),
     radial-gradient(circle at 35% 58%, rgba(90, 111, 91, 0.18), transparent 24%),
     linear-gradient(90deg, rgba(5, 7, 5, 0.96), rgba(28, 39, 29, 0.5), rgba(8, 3, 2, 0.96));
   background-position: center, center, center, center;
@@ -2099,7 +2099,7 @@ body:has(.room-scene.clue-book-open) .back-button {
 .room-scene-digital[data-room-view="right"] {
   background-image:
     linear-gradient(90deg, rgba(6, 2, 1, 0.54), rgba(36, 12, 7, 0.03), rgba(6, 2, 1, 0.6)),
-    url("./assets/digital-room-right.webp"),
+    url("./assets/digital-room-right.png"),
     radial-gradient(circle at 60% 44%, rgba(90, 111, 91, 0.22), transparent 25%),
     linear-gradient(90deg, rgba(5, 7, 5, 0.96), rgba(28, 39, 29, 0.5), rgba(8, 3, 2, 0.96));
   background-position: center, center, center, center;
@@ -2109,7 +2109,7 @@ body:has(.room-scene.clue-book-open) .back-button {
 .room-scene-relational {
   background-image:
     linear-gradient(90deg, rgba(6, 2, 1, 0.6), rgba(36, 12, 7, 0.04), rgba(6, 2, 1, 0.62)),
-    url("./assets/relational-room-front.webp"),
+    url("./assets/relational-room-front.png"),
     radial-gradient(circle at 50% 36%, rgba(122, 50, 45, 0.22), transparent 28%),
     linear-gradient(90deg, rgba(8, 3, 2, 0.96), rgba(42, 18, 14, 0.52), rgba(8, 3, 2, 0.96));
   background-position: center, center, center, center;
@@ -2119,7 +2119,7 @@ body:has(.room-scene.clue-book-open) .back-button {
 .room-scene-relational[data-room-view="left"] {
   background-image:
     linear-gradient(90deg, rgba(6, 2, 1, 0.58), rgba(36, 12, 7, 0.03), rgba(6, 2, 1, 0.66)),
-    url("./assets/relational-room-left.webp"),
+    url("./assets/relational-room-left.png"),
     radial-gradient(circle at 36% 48%, rgba(122, 50, 45, 0.2), transparent 30%),
     linear-gradient(90deg, rgba(8, 3, 2, 0.96), rgba(42, 18, 14, 0.46), rgba(8, 3, 2, 0.96));
   background-position: center, center, center, center;
@@ -2129,7 +2129,7 @@ body:has(.room-scene.clue-book-open) .back-button {
 .room-scene-relational[data-room-view="right"] {
   background-image:
     linear-gradient(90deg, rgba(6, 2, 1, 0.62), rgba(36, 12, 7, 0.03), rgba(6, 2, 1, 0.58)),
-    url("./assets/relational-room-right.webp"),
+    url("./assets/relational-room-right.png"),
     radial-gradient(circle at 60% 48%, rgba(122, 50, 45, 0.2), transparent 30%),
     linear-gradient(90deg, rgba(8, 3, 2, 0.96), rgba(42, 18, 14, 0.46), rgba(8, 3, 2, 0.96));
   background-position: center, center, center, center;
@@ -2497,7 +2497,7 @@ body:has(.room-scene.clue-book-open) .back-button {
   aspect-ratio: 16 / 9;
   transform: translate(-50%, -50%) scale(0.98);
   color: rgba(45, 24, 17, 0.94);
-  background: url("./assets/clue-book-template.webp") center / 100% 100% no-repeat;
+  background: url("./assets/clue-book-template.png") center / 100% 100% no-repeat;
   border: 0;
   box-shadow:
     0 30px 90px rgba(0, 0, 0, 0.72);
@@ -3070,7 +3070,7 @@ body:has(.room-scene.clue-book-open) .back-button {
   overflow: hidden;
   background:
     linear-gradient(180deg, rgba(0, 0, 0, 0.04), rgba(0, 0, 0, 0.12)),
-    url("./assets/case-folder-bg.webp") center / cover no-repeat;
+    url("./assets/case-folder-bg.png") center / cover no-repeat;
   box-shadow:
     inset 0 0 90px rgba(0, 0, 0, 0.22),
     0 24px 70px rgba(0, 0, 0, 0.58);
